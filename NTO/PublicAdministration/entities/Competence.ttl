@@ -32,6 +32,7 @@ ogit.PublicAdministration:Competence
 		ogit:name
 	);
 	ogit:allowed (
+		[ ogit:governs  ogit.PublicAdministration:PublicService ]
 		[ ogit:describes  ogit.PublicAdministration:PublicService ]
 		[ ogit:overrides  ogit.PublicAdministration:Competence ]
 		[ ogit:extends  ogit.PublicAdministration:Competence ]
