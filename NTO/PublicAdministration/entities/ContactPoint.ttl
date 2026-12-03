@@ -19,6 +19,8 @@ ogit.PublicAdministration:ContactPoint
 	);
 	ogit:optional-attributes (
 		ogit:email
+		ogit:type
+		ogit:value
 		ogit:description
 		ogit:validFrom
 		ogit:validTo
