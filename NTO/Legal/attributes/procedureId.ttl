@@ -1,0 +1,14 @@
+@prefix rdfs:    	<http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     	<http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: 	<http://purl.org/dc/terms/> .
+@prefix ogit:    	<http://www.purl.org/ogit/> .
+@prefix ogit.Legal: <http://www.purl.org/ogit/Legal/> .
+
+ogit.Legal:procedureId
+	a owl:DatatypeProperty;
+	rdfs:subPropertyOf ogit:Attribute;
+	rdfs:label "procedureId";
+	dcterms:description "Identifier of the legislative or parliamentary procedure in the source system.";
+	dcterms:valid "start=2026-12-08;";
+	dcterms:creator "Daniel Brommer";
+.
