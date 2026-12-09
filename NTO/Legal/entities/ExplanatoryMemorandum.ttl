@@ -1,0 +1,44 @@
+@prefix rdfs:    	<http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     	<http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: 	<http://purl.org/dc/terms/> .
+@prefix ogit:    	<http://www.purl.org/ogit/> .
+@prefix ogit.Legal: <http://www.purl.org/ogit/Legal/> .
+
+ogit.Legal:ExplanatoryMemorandum
+	a rdfs:Class;
+	rdfs:subClassOf ogit:Entity;
+	rdfs:label "ExplanatoryMemorandum";
+	dcterms:description """The explanatory memorandum (statement of reasons) of an enacted legislative draft.
+	It explains why the legislator chose the regulations of a legal norm or of its individual clauses.""";
+	# For ranges, see https://www.dublincore.org/specifications/dublin-core/dcmi-period/
+	dcterms:valid "start=2026-12-08;";
+	dcterms:creator "Daniel Brommer";
+	ogit:scope "NTO";
+	ogit:parent ogit:Node;
+	ogit:blob "true";
+	ogit:mandatory-attributes (
+	);
+	ogit:optional-attributes (
+		ogit:id
+		ogit:title
+		ogit:url
+		ogit:status
+		ogit:summary
+		ogit:author
+		ogit:createdAt
+		ogit:startedAt
+		ogit:source
+		ogit:type
+		ogit.Legal:procedureId
+		ogit.Legal:legislativePeriod
+		ogit.Legal:amendedNorms
+	);
+	ogit:indexed-attributes (
+		ogit:id
+		ogit:title
+	);
+	ogit:allowed (
+		[ ogit:describes  ogit.Legal:LegalNorm ]
+		[ ogit:describes  ogit.Legal:LegalClause ]
+	);
+.
