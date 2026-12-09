@@ -3,7 +3,6 @@
 @prefix dcterms: 	<http://purl.org/dc/terms/> .
 @prefix ogit:    	<http://www.purl.org/ogit/> .
 @prefix ogit.Legal: <http://www.purl.org/ogit/Legal/> .
-@prefix ogit.Politics: <http://www.purl.org/ogit/Politics/> .
 
 ogit.Legal:ExplanatoryMemorandum
 	a rdfs:Class;
@@ -31,7 +30,7 @@ ogit.Legal:ExplanatoryMemorandum
 		ogit:source
 		ogit:type
 		ogit.Legal:procedureId
-		ogit.Politics:legislation
+		ogit.Legal:legislativePeriod
 		ogit.Legal:amendedNorms
 	);
 	ogit:indexed-attributes (
