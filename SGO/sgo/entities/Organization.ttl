@@ -36,6 +36,7 @@
 @prefix ogit.HR.Recruiting:     <http://www.purl.org/ogit/HR/Recruiting/> .
 @prefix ogit.Forms: <http://www.purl.org/ogit/Forms/> .
 @prefix ogit.Project: <http://www.purl.org/ogit/Project/> .
+@prefix ogit.PublicAdministration: <http://www.purl.org/ogit/PublicAdministration/> .
 
 ogit:Organization
 	a rdfs:Class;
@@ -182,6 +183,7 @@ The ogit/function attribute should be used to tell what kind of grouping an enti
 			[ ogit:follows ogit.Religion:BeliefSystem ]
 			[ ogit:provides ogit.Forms:Form]
 			[ ogit:contributes ogit.Project:Project ]
+			[ ogit.PublicAdministration:digitalizes ogit.ServiceManagement:Service]
 
 			# --- OSINT Security Extension additions (2026-05-02) ---
 			# Reuse existing verbs (extending allowed-target lists)
