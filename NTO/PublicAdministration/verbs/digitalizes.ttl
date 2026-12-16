@@ -1,0 +1,14 @@
+@prefix ogit:                    <http://www.purl.org/ogit/> .
+@prefix owl:                     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:                    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms:                 <http://purl.org/dc/terms/> .
+@prefix ogit.PublicAdministration: <http://www.purl.org/ogit/PublicAdministration/> .
+
+ogit.PublicAdministration:digitalizes
+	a owl:ObjectProperty;
+	rdfs:subPropertyOf ogit:Verb;
+	rdfs:label "digitalizes";
+	dcterms:description "Indicates that the subject (e.g. an online service, process or form) makes the object (an administrative service) available for digital application and processing.";
+	dcterms:valid "start=2026-12-16;";
+	dcterms:creator "Frauke Andersen";
+.
